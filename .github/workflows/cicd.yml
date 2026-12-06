@@ -2,9 +2,6 @@ name: CI
 
 permissions:
   contents: read
-  actions: read
-  pull-requests: write
-  security-events: write
 
 on:
   push:
@@ -28,6 +25,11 @@ jobs:
   all:
     if: github.run_id != 1
     name: Build & Tests
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: write
+      security-events: write
     uses: dailydevops/pipelines/.github/workflows/build-dotnet-single.yml@15f46c286a69f930c0202c00a22d17aa225fd3f6 # 2.9.0
     with:
       dotnetLogging: ${{ inputs.dotnet-logging }}
