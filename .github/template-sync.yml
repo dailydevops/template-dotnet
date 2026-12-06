@@ -1,5 +1,5 @@
 # Every time I update this file without changing the content, I increment this counter.
-# Counter: 3
+# Counter: 4
 
 files:
   - "!**/*"
@@ -11,7 +11,6 @@ files:
   - "GitVersion.yml"
   - "global.json"
   - "nuget.config"
-  - "renovate.json"
   - "testEnvironments.json"
   - ".github/agents/**/*"
   - ".github/CODEOWNERS"
