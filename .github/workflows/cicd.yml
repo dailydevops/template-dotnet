@@ -30,7 +30,7 @@ jobs:
       actions: read
       pull-requests: write
       security-events: write
-    uses: dailydevops/pipelines/.github/workflows/build-dotnet-single.yml@4f108bf7433974585ceb9ad3e67cd2f0d79ba372 # 2.9.8
+    uses: dailydevops/pipelines/.github/workflows/build-dotnet-single.yml@8a378c9ec9bb7472bb057ea708df50493113c0f5 # 2.9.11
     with:
       dotnetLogging: ${{ inputs.dotnet-logging }}
       dotnetVersion: ${{ vars.NE_DOTNET_TARGETFRAMEWORKS }}
